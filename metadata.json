@@ -1,0 +1,8 @@
+
+{
+  "name": "The Better You - Holistic Wellness Companion",
+  "description": "A comprehensive health and wellness application that provides personalized BMI tracking, AI-powered meal and exercise planning, and smart activity reminders.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
